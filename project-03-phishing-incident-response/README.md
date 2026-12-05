@@ -1,4 +1,4 @@
-# Project 3 — Phishing Incident Response Playbook
+# Project  — Phishing Incident Response Playbook
 
 **Exercise:** IR-001  
 **Author:** Affissou Gbadamassi  
