@@ -46,3 +46,7 @@ Run `python score_iocs.py` in this folder to regenerate the CSV using Python’s
 ## Sample attribution
 
 [Phishing Pot by Rafael Peixoto](https://github.com/rf-peixoto/phishing_pot) provided the source sample `email/sample-1.eml`. [Dataset maintainer](https://www.linkedin.com/in/rf-peixoto).
+
+## Related portfolio project
+
+[Project 3 — Phishing Incident Response Playbook](project-03-phishing-incident-response/README.md) uses PHISH-001 as the starting point for a simulated incident response tabletop.
